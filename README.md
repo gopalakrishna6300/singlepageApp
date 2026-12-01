@@ -1,2 +1,2 @@
 # singlepageApp
-my information
+my info
